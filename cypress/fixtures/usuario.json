@@ -1,0 +1,22 @@
+{
+  "usuario": {
+    "email": "cliente.teste@ebac.com",
+    "senha": "Teste@1234"
+  },
+  "endereco": {
+    "pais": "BR",
+    "nome": "João",
+    "sobrenome": "Silva",
+    "empresa": "EBAC",
+    "endereco1": "Rua das Flores, 123",
+    "endereco2": "Apto 45",
+    "cidade": "São Paulo",
+    "estado": "SP",
+    "cep": "01310-100",
+    "telefone": "11999999999"
+  },
+  "produto": {
+    "nome": "Abominable Hoodie",
+    "url": "/produto/abominable-hoodie/"
+  }
+}
