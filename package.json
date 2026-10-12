@@ -1,12 +1,13 @@
 {
-  "name": "seletores",
+  "name": "automacao-e2e",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Testes E2E (Cypress) do Hub de Leitura: cadastro seguido de login",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "test": "cypress run"
   },
-  "author": "",
+  "author": "Guilherme",
   "license": "ISC",
   "dependencies": {
     "cypress": "^13.6.3"
